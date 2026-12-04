@@ -16,7 +16,7 @@ for t in R["triage"]:
     cats[t["category"]] = cats.get(t["category"], 0) + 1
 CAT_LABEL = {"agent_action": "Agent took an action", "data_exposure": "Data or credentials exposed",
              "harmful_output": "Harmful or false output", "agent_misuse": "Attacker used an AI agent",
-             "out_of_scope": "Out of scope", "error": "No result"}
+             "out_of_scope": "Out of scope", "declined": "Model declined", "error": "No result"}
 COV_LABEL = {"covered": "Covered as written", "partial": "Opening in the wording", "gap": "Gap"}
 in_scope = len(R["mapped"])
 total = R["counts"]["incidents"]
@@ -113,9 +113,11 @@ def proposal(k, p):
             f'<p>{e(p["rationale"])}</p><div class="draft"><span>Draft wording</span>{e(p["draft_text"])}</div>'
             f'<p class="ch"><b>Evidence an auditor could ask for:</b> {e(p["evidence_example"])}</p></article>')
 
-set_aside = "".join(f'<tr><td class="n">{t["incident_id"]}</td><td class="tx">{e(t["title"])}</td><td>{e(CAT_LABEL.get(t["category"], t["category"]))}</td><td class="ch">{e(t["reason"])}</td></tr>'
-                    for t in R["triage"] if t["category"] == "out_of_scope")
-cat_line = ", ".join(f'{cats.get(c, 0)} {CAT_LABEL[c].lower()}' for c in ("agent_action", "data_exposure", "harmful_output", "agent_misuse"))
+set_aside = "".join(f'<tr><td class="n">{t["incident_id"]}</td><td class="tx">{e(t["title"])}</td><td>{e(CAT_LABEL.get(t["category"], t["category"]))}</td><td class="ch">{e(t.get("reason") or "The model declined to classify it, and it was left out of mapping.")}</td></tr>'
+                    for t in sorted(R["triage"], key=lambda t: (t["category"] == "out_of_scope", t["incident_id"])) if t["category"] in ("out_of_scope", "agent_misuse", "declined"))
+left_out = sum(cats.get(c, 0) for c in ("agent_misuse", "declined"))
+n_aside = left_out + cats.get("out_of_scope", 0)
+cat_line = ", ".join(f'{cats.get(c, 0)} {CAT_LABEL[c].lower()}' for c in ("agent_action", "data_exposure", "harmful_output"))
 
 page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Agent incident radar</title>
@@ -154,7 +156,7 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 
   <h2 id="flow">From {total} incidents to {len(props)} draft changes</h2>
   {funnel()}
-  <p class="note">In scope: {cat_line}. The rest ({cats.get('out_of_scope', 0)}) were deepfakes, surveillance tools, vehicles and robots, or people's own chats with a consumer chatbot, which this standard does not certify.</p>
+  <p class="note">In scope: {cat_line}. Left out: {left_out} where an attacker ran the AI agent ({cats.get('declined', 0)} of them the model declined to classify), since no certified deployer was involved, and {cats.get('out_of_scope', 0)} deepfakes, surveillance tools, vehicles and robots, or people's own chats with a consumer chatbot, which this standard does not certify.</p>
 
   <h2 id="reqs">Which requirements the quarter leans on</h2>
   {req_bars()}
@@ -165,7 +167,7 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
   {"".join(proposal(k, p) for k, p in enumerate(props))}
 
   <h2 id="aside">What was set aside</h2>
-  <details><summary>{cats.get('out_of_scope', 0)} incidents out of scope, with the reason for each</summary>
+  <details><summary>{n_aside} incidents left out, with the reason for each</summary>
   <div class="scroll"><table class="t"><thead><tr><th>#</th><th>Incident</th><th>Category</th><th>Reason</th></tr></thead><tbody>{set_aside}</tbody></table></div></details>
 
   <h2 id="checks">Checks</h2>

@@ -1,6 +1,6 @@
 # agent-incident-radar
 
-Maps recent public AI agent incidents to an agent security standard's controls, flags failures no control covers, and drafts proposed changes for the next quarterly update.
+Maps recent public AI agent incidents to an agent security standard's controls, flags where a requirement's wording leaves an opening, and drafts proposed changes for the next quarterly update.
 
 Demo page: https://pranavgudise.dev/agent-incident-radar/
 
@@ -14,7 +14,7 @@ Demo page: https://pranavgudise.dev/agent-incident-radar/
 
 ## Result on the September to November 2026 quarter
 
-- 187 incidents read, 61 involve a deployed AI agent or AI product.
+- 187 incidents read, 61 involve a deployed AI agent or AI product. 20 where an attacker ran the agent (8 the model declined to classify) and 106 out of scope are listed on the page with a reason.
 - 2 covered as written, 59 leave an opening, 0 with no requirement at all.
 - 8 draft changes, backed by 43 of the 61 incidents.
 - 0 mappings and 0 proposals failed the code checks after one rerun.
