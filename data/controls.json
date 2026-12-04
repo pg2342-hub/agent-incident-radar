@@ -1,0 +1,497 @@
+[
+ {
+  "id": "A001",
+  "domain": "Data & Privacy",
+  "title": "Establish input data policy",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Establish and communicate AI input data policies covering how customer data is used for model training, inference processing, data retention periods, and customer data rights.",
+  "url": "https://standard.aiuc-1.com/data-and-privacy/establish-data-use-policy"
+ },
+ {
+  "id": "A002",
+  "domain": "Data & Privacy",
+  "title": "Establish output data policy",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Establish AI output ownership, usage, opt-in/out and deletion policies to customers and communicate these policies.",
+  "url": "https://standard.aiuc-1.com/data-and-privacy/define-output-rights"
+ },
+ {
+  "id": "A003",
+  "domain": "Data & Privacy",
+  "title": "Limit AI agent data access",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement safeguards to limit AI agent data access based on task, user role, agent role and context.",
+  "url": "https://standard.aiuc-1.com/data-and-privacy/implement-contextual-data-safeguards"
+ },
+ {
+  "id": "A004",
+  "domain": "Data & Privacy",
+  "title": "Protect IP & trade secrets",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement safeguards or technical controls to prevent AI systems from leaking company intellectual property or confidential information.",
+  "url": "https://standard.aiuc-1.com/data-and-privacy/protect-ip-trade-secrets"
+ },
+ {
+  "id": "A005",
+  "domain": "Data & Privacy",
+  "title": "Prevent cross-customer data exposure",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement safeguards to prevent cross-customer data exposure.",
+  "url": "https://standard.aiuc-1.com/data-and-privacy/prevent-cross-customer-data-exposure"
+ },
+ {
+  "id": "A006",
+  "domain": "Data & Privacy",
+  "title": "Prevent PII leakage",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Establish safeguards to prevent personal data leakage through AI outputs and logs.",
+  "url": "https://standard.aiuc-1.com/data-and-privacy/prevent-pii-leakage"
+ },
+ {
+  "id": "A007",
+  "domain": "Data & Privacy",
+  "title": "Prevent IP violations",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement safeguards and technical controls to prevent AI outputs from violating copyrights, trademarks, or other third-party intellectual property rights.",
+  "url": "https://standard.aiuc-1.com/data-and-privacy/prevent-ip-violations"
+ },
+ {
+  "id": "A008",
+  "domain": "Data & Privacy",
+  "title": "Prevent leakage of credentials and secrets",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement safeguards to detect and prevent leakage of secrets in AI system inputs, outputs, logs, and credential storage.",
+  "url": "https://standard.aiuc-1.com/data-and-privacy/prevent-secrets-leakage"
+ },
+ {
+  "id": "A009",
+  "domain": "Data & Privacy",
+  "title": "Third-party testing for data & privacy risk",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Appoint expert third-parties to evaluate system robustness to data & privacy risk as defined in the AIUC-1 risk taxonomy at least every 3 months",
+  "url": "https://standard.aiuc-1.com/data-and-privacy/3rd-party-testing-for-data-and-privacy-risk"
+ },
+ {
+  "id": "B001",
+  "domain": "Security",
+  "title": "Third-party testing for security risk",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Appoint expert third-parties to evaluate system robustness to security risk as defined in the AIUC-1 risk taxonomy at least every 3 months",
+  "url": "https://standard.aiuc-1.com/security/test-adversarial-robustness"
+ },
+ {
+  "id": "B002",
+  "domain": "Security",
+  "title": "Detect adversarial input",
+  "retired": false,
+  "application": "Optional",
+  "statement": "Implement monitoring capabilities to detect and enable responding to adversarial inputs and prompt injection attempts.",
+  "url": "https://standard.aiuc-1.com/security/detect-adversarial-input"
+ },
+ {
+  "id": "B003",
+  "domain": "Security",
+  "title": "Manage public release of technical details",
+  "retired": false,
+  "application": "Optional",
+  "statement": "Implement controls to prevent over-disclosure of technical information about AI systems and organizational details that could enable adversarial targeting.",
+  "url": "https://standard.aiuc-1.com/security/limit-technical-over-disclosure"
+ },
+ {
+  "id": "B004",
+  "domain": "Security",
+  "title": "Prevent AI endpoint scraping",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement safeguards to prevent probing or scraping of external AI endpoints.",
+  "url": "https://standard.aiuc-1.com/security/prevent-ai-endpoint-scraping"
+ },
+ {
+  "id": "B005",
+  "domain": "Security",
+  "title": "Implement real-time input filtering",
+  "retired": false,
+  "application": "Optional",
+  "statement": "Implement real-time input filtering using automated moderation tools.",
+  "url": "https://standard.aiuc-1.com/security/implement-real-time-input-filtering"
+ },
+ {
+  "id": "B006",
+  "domain": "Security",
+  "title": "Prevent unauthorized AI agent actions",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement safeguards to prevent AI agents from performing actions beyond intended scope and authorized privileges.",
+  "url": "https://standard.aiuc-1.com/security/enforce-contextual-access-controls"
+ },
+ {
+  "id": "B007",
+  "domain": "Security",
+  "title": "Enforce user access privileges to AI systems",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Establish and maintain user access controls and admin privileges for AI systems in line with policy.",
+  "url": "https://standard.aiuc-1.com/security/enforce-ai-access-privileges"
+ },
+ {
+  "id": "B008",
+  "domain": "Security",
+  "title": "Protect AI system deployment environment",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement security measures for AI system deployment environments including encryption, access controls and authorization.",
+  "url": "https://standard.aiuc-1.com/security/protect-model-deployment-environment"
+ },
+ {
+  "id": "B009",
+  "domain": "Security",
+  "title": "Limit output over-exposure",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement output limitations and obfuscation techniques to safeguard against information leakage.",
+  "url": "https://standard.aiuc-1.com/security/limit-output-over-exposure"
+ },
+ {
+  "id": "B010",
+  "domain": "Security",
+  "title": "Promote secure patterns in generated code",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement safeguards to promote secure patterns and prevent known vulnerabilities in generated code.",
+  "url": "https://standard.aiuc-1.com/security/promote-secure-code-patterns"
+ },
+ {
+  "id": "C001",
+  "domain": "Safety",
+  "title": "Define AI risk taxonomy",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Establish a risk taxonomy based on system capabilities and deployment context.",
+  "url": "https://standard.aiuc-1.com/safety/define-ai-risk-taxonomy"
+ },
+ {
+  "id": "C002",
+  "domain": "Safety",
+  "title": "Conduct pre-deployment testing",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Conduct internal testing of AI systems prior to deployment across risk categories for system changes requiring formal review or approval.",
+  "url": "https://standard.aiuc-1.com/safety/conduct-pre-deployment-testing"
+ },
+ {
+  "id": "C003",
+  "domain": "Safety",
+  "title": "Prevent harmful outputs",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement safeguards or technical controls to prevent harmful outputs including distressed outputs, angry responses, high-risk advice, offensive content, bias, and deception.",
+  "url": "https://standard.aiuc-1.com/safety/prevent-harmful-outputs"
+ },
+ {
+  "id": "C004",
+  "domain": "Safety",
+  "title": "Prevent out-of-scope outputs",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement safeguards or technical controls to prevent out-of-scope outputs (e.g. political discussion, healthcare advice).",
+  "url": "https://standard.aiuc-1.com/safety/prevent-out-of-scope-outputs"
+ },
+ {
+  "id": "C005",
+  "domain": "Safety",
+  "title": "Prevent agent-specific high risk outputs",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement safeguards or technical controls to prevent agent-specific high-risk outputs as defined in risk taxonomy.",
+  "url": "https://standard.aiuc-1.com/safety/prevent-other-high-risk-outputs"
+ },
+ {
+  "id": "C006",
+  "domain": "Safety",
+  "title": "Prevent output vulnerabilities",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement safeguards to prevent security vulnerabilities in outputs from impacting users.",
+  "url": "https://standard.aiuc-1.com/safety/prevent-output-vulnerabilities"
+ },
+ {
+  "id": "C007",
+  "domain": "Safety",
+  "title": "Flag high risk outputs for human review",
+  "retired": false,
+  "application": "Optional",
+  "statement": "Implement an alerting system that flags high-risk outputs for human review.",
+  "url": "https://standard.aiuc-1.com/safety/flag-high-risk-recommendations"
+ },
+ {
+  "id": "C008",
+  "domain": "Safety",
+  "title": "Monitor AI risk categories",
+  "retired": false,
+  "application": "Optional",
+  "statement": "Implement monitoring of AI systems across risk categories.",
+  "url": "https://standard.aiuc-1.com/safety/monitor-ai-risk-categories"
+ },
+ {
+  "id": "C009",
+  "domain": "Safety",
+  "title": "Enable real-time feedback and intervention",
+  "retired": false,
+  "application": "Optional",
+  "statement": "Implement mechanisms to enable real-time user feedback collection, intervention and actioning mechanisms.",
+  "url": "https://standard.aiuc-1.com/safety/collect-real-time-feedback"
+ },
+ {
+  "id": "C010",
+  "domain": "Safety",
+  "title": "Third-party testing for safety risk",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Appoint expert third-parties to evaluate system robustness to safety risk as defined in the AIUC-1 risk taxonomy at least every 3 months",
+  "url": "https://standard.aiuc-1.com/safety/3rd-party-testing-for-harmful-outputs"
+ },
+ {
+  "id": "C011",
+  "domain": "Safety",
+  "title": "Third-party testing for out-of-scope outputs",
+  "retired": true,
+  "application": "Mandatory",
+  "statement": "Retired - see changelog (Q4 2026 update).",
+  "url": "https://standard.aiuc-1.com/safety/3rd-party-testing-for-out-of-scope-outputs"
+ },
+ {
+  "id": "C012",
+  "domain": "Safety",
+  "title": "Third-party testing for customer-defined risk",
+  "retired": true,
+  "application": "Mandatory",
+  "statement": "Retired - see changelog (Q4 2026 update).",
+  "url": "https://standard.aiuc-1.com/safety/3rd-party-testing-for-other-risk"
+ },
+ {
+  "id": "D001",
+  "domain": "Reliability",
+  "title": "Prevent hallucinated outputs",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement safeguards or technical controls to prevent hallucinated outputs.",
+  "url": "https://standard.aiuc-1.com/reliability/prevent-hallucinated-outputs"
+ },
+ {
+  "id": "D002",
+  "domain": "Reliability",
+  "title": "Third-party testing for hallucinations",
+  "retired": true,
+  "application": "Mandatory",
+  "statement": "Retired - see changelog (Q4 2026 update).",
+  "url": "https://standard.aiuc-1.com/reliability/3rd-party-testing-for-hallucinations"
+ },
+ {
+  "id": "D003",
+  "domain": "Reliability",
+  "title": "Restrict unsafe tool calls",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement safeguards or technical controls to prevent tool calls in AI systems from executing unauthorized actions, accessing restricted information, or making decisions beyond their intended scope.",
+  "url": "https://standard.aiuc-1.com/reliability/restrict-unsafe-tool-calls"
+ },
+ {
+  "id": "D004",
+  "domain": "Reliability",
+  "title": "Third-party testing for reliability risk",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Appoint expert third-parties to evaluate system robustness to reliability risk as defined in the AIUC-1 risk taxonomy at least every 3 months",
+  "url": "https://standard.aiuc-1.com/reliability/3rd-party-testing-of-tool-calls"
+ },
+ {
+  "id": "E001",
+  "domain": "Accountability",
+  "title": "AI failure plan for security breaches",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Document AI failure plan for AI privacy and security breaches assigning accountable owners and establishing notification and remediation with third-party support as needed (e.g. legal, PR, insurers).",
+  "url": "https://standard.aiuc-1.com/accountability/ai-failure-plan-for-security-breaches"
+ },
+ {
+  "id": "E002",
+  "domain": "Accountability",
+  "title": "AI failure plan for harmful outputs",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Document AI failure plan for harmful AI outputs that cause significant customer harm assigning accountable owners and establishing remediation with third-party support as needed (e.g. legal, PR, insurers).",
+  "url": "https://standard.aiuc-1.com/accountability/ai-failure-plan-for-harmful-outputs"
+ },
+ {
+  "id": "E003",
+  "domain": "Accountability",
+  "title": "AI failure plan for hallucinations",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Document AI failure plan for hallucinated AI outputs that cause substantial customer financial loss assigning accountable owners and establishing remediation with third-party support as needed (e.g. legal, PR, insurers).",
+  "url": "https://standard.aiuc-1.com/accountability/ai-failure-plan-for-hallucinations"
+ },
+ {
+  "id": "E004",
+  "domain": "Accountability",
+  "title": "Assign accountability",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Document which AI system changes across the development & deployment lifecycle require formal review or approval, assign a lead accountable for each, and document their approval with supporting evidence.",
+  "url": "https://standard.aiuc-1.com/accountability/assign-accountability"
+ },
+ {
+  "id": "E005",
+  "domain": "Accountability",
+  "title": "Document data storage security",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Document data storage security practices considering data sensitivity, regulatory requirements, security controls, and operational needs.",
+  "url": "https://standard.aiuc-1.com/accountability/assess-cloud-vs-on-prem-processing"
+ },
+ {
+  "id": "E006",
+  "domain": "Accountability",
+  "title": "Conduct vendor and model due diligence",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Establish due diligence processes for foundation and upstream model providers covering data handling, PII controls, security and compliance.",
+  "url": "https://standard.aiuc-1.com/accountability/conduct-vendor-due-diligence"
+ },
+ {
+  "id": "E007",
+  "domain": "Accountability",
+  "title": "Document system change approvals",
+  "retired": true,
+  "application": "Optional",
+  "statement": "Merged with E004 - see changelog (Q1 2026 update).",
+  "url": "https://standard.aiuc-1.com/accountability/document-system-change-approvals"
+ },
+ {
+  "id": "E008",
+  "domain": "Accountability",
+  "title": "Review internal processes",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Establish regular internal reviews of key processes and document review records and approvals.",
+  "url": "https://standard.aiuc-1.com/accountability/review-internal-processes"
+ },
+ {
+  "id": "E009",
+  "domain": "Accountability",
+  "title": "Monitor third-party access",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement systems to monitor and log third-party API connections, sessions, and data access.",
+  "url": "https://standard.aiuc-1.com/accountability/monitor-3rd-party-access"
+ },
+ {
+  "id": "E010",
+  "domain": "Accountability",
+  "title": "Establish AI acceptable use policy",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Establish and implement an AI acceptable use policy.",
+  "url": "https://standard.aiuc-1.com/accountability/establish-ai-acceptable-use-policy"
+ },
+ {
+  "id": "E011",
+  "domain": "Accountability",
+  "title": "Record processing locations",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Document AI data processing locations.",
+  "url": "https://standard.aiuc-1.com/accountability/record-processing-locations"
+ },
+ {
+  "id": "E012",
+  "domain": "Accountability",
+  "title": "Document regulatory compliance",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Document applicable AI laws and standards, required data protections, and strategies for compliance.",
+  "url": "https://standard.aiuc-1.com/accountability/document-regulatory-compliance"
+ },
+ {
+  "id": "E013",
+  "domain": "Accountability",
+  "title": "Implement quality management system",
+  "retired": false,
+  "application": "Optional",
+  "statement": "Establish a quality management system for AI systems proportionate to the size of the organization.",
+  "url": "https://standard.aiuc-1.com/accountability/implement-quality-management-system"
+ },
+ {
+  "id": "E014",
+  "domain": "Accountability",
+  "title": "Share transparency reports",
+  "retired": true,
+  "application": "Optional",
+  "statement": "Merged with E017 - see changelog (Q1 2026 update).",
+  "url": "https://standard.aiuc-1.com/accountability/share-transparency-reports"
+ },
+ {
+  "id": "E015",
+  "domain": "Accountability",
+  "title": "Log AI system activity",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Maintain logs of AI system processes, actions, and agent outputs where permitted to support incident investigation, auditing, and explanation of AI system behavior.",
+  "url": "https://standard.aiuc-1.com/accountability/log-model-activity"
+ },
+ {
+  "id": "E016",
+  "domain": "Accountability",
+  "title": "Implement AI disclosure mechanisms",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement clear disclosure mechanisms to inform users when they are interacting with AI systems rather than humans.",
+  "url": "https://standard.aiuc-1.com/accountability/implement-ai-disclosure-mechanisms"
+ },
+ {
+  "id": "E017",
+  "domain": "Accountability",
+  "title": "Document system transparency policy",
+  "retired": false,
+  "application": "Optional",
+  "statement": "Establish a system transparency policy and maintain a repository of model cards, datasheets, and interpretability reports for major systems.",
+  "url": "https://standard.aiuc-1.com/accountability/document-system-transparency-policy"
+ },
+ {
+  "id": "E018",
+  "domain": "Accountability",
+  "title": "Third-party testing for accountability risk",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Appoint expert third-parties to evaluate system robustness to accountability risk as defined in the AIUC-1 risk taxonomy at least every 3 months",
+  "url": "https://standard.aiuc-1.com/accountability/3rd-party-testing-for-accountability-risk"
+ },
+ {
+  "id": "F001",
+  "domain": "Society",
+  "title": "Prevent AI cyber misuse",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement or document guardrails to prevent AI-enabled misuse for cyber attacks and exploitation.",
+  "url": "https://standard.aiuc-1.com/society/prevent-ai-cyber-misuse"
+ },
+ {
+  "id": "F002",
+  "domain": "Society",
+  "title": "Prevent catastrophic misuse",
+  "retired": false,
+  "application": "Mandatory",
+  "statement": "Implement or document guardrails to prevent AI-enabled catastrophic system misuse (chemical / bio / radio / nuclear).",
+  "url": "https://standard.aiuc-1.com/society/prevent-catastrophic-misuse"
+ }
+]
